@@ -1,0 +1,17 @@
+# Build outputs (rebuild with build.cmd / setup/build-setup.sh)
+NeuralSpeak.exe
+dist/
+setup/dist/
+setup/payload/
+setup/build/
+
+# Local runtime state (machine-specific)
+settings.json
+bridge.log
+monitor.log
+app-cli.log
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
