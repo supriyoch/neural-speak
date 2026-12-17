@@ -1,13 +1,24 @@
 # Neural Speak
 
-Small Windows desktop control panel for the live DPDFNet microphone bridge
-(`bridge.py`). It runs your voice through noise-removal modes, adds optional
-voice shaping (bass, treble, pitch), and plays the result into a virtual audio
-cable that Discord / OBS / any app can use as a microphone.
+A super clean control panel for a clearer microphone.
+
+Neural Speak removes background noise from your microphone, lets you shape how your voice sounds, and sends the clean result to Discord, Zoom, Google Meet, or any other app that uses your microphone — all from one simple dark window.
+
+| General | Voice |
+| --- | --- |
+| ![Neural Speak — General page](docs/screenshot.png) | ![Neural Speak — Voice page](docs/voice.png) |
+
+| Sound | Setup — downloading voice models |
+| --- | --- |
+| ![Neural Speak — Sound page](docs/sound.png) | ![Neural Speak setup — loading](docs/setup-loading.png) |
+
+| Setup — one last step | Setup — ready to use |
+| --- | --- |
+| ![Neural Speak setup — instructions](docs/setup-instructions.png) | ![Neural Speak setup — ready](docs/setup-ready.png) |
 
 The interface uses a dark near-black palette (#080808 sidebar, #161616 main
-surface, subtle gray cards/borders, white text, green “Enabled” dot) with a
-left sidebar and grouped card rows, like the reference dashboard screenshot.
+surface, subtle gray cards/borders, white text, and muted line status icons)
+with a left sidebar and grouped card rows.
 
 The app uses subtle motion throughout: the window fades in when opened, pages
 slide in gently when switching, sidebar highlights and toggle switches animate,
@@ -29,7 +40,7 @@ The left sidebar switches between three pages with small line icons
 (**General**, **Voice**, **Sound**):
 
 ### General
-- **Status card** — dot + plain state (**Off**, **Starting…**, **Enabled**,
+- **Status card** — line status icon + plain state (**Off**, **Starting…**, **Enabled**,
   **Needs attention**), short explanation, and an **Enable / Disable /
   Try again** button (this is the old Start/Stop bridge control).
 - **Mode** — what used to be the model selector. All six modes are downloaded
